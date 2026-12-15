@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Road Intel</title>
+
+<style>
+:root {
+    --navy: #102A43;
+    --green: #2F855A;
+    --orange: #DD6B20;
+    --light: #F7FAFC;
+    --gray: #6B7280;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Inter, Segoe UI, Arial, sans-serif;
+    background:
+        linear-gradient(
+            rgba(16, 42, 67, 0.88),
+            rgba(16, 42, 67, 0.92)
+        ),
+        url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 800px;
+}
+
+.logo {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+.logo-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 1rem;
+    border: 3px solid var(--orange);
+    border-radius: 50%;
+    position: relative;
+}
+
+.logo-icon::before {
+    content: "";
+    position: absolute;
+    top: 18%;
+    left: 48%;
+    width: 4px;
+    height: 42px;
+    background: var(--orange);
+}
+
+.logo-icon::after {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 15px solid var(--orange);
+}
+
+h1 {
+    font-size: clamp(3rem, 7vw, 5rem);
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 0.5rem;
+}
+
+.brand {
+    color: var(--orange);
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #d4dbe3;
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+.coming-soon {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.description {
+    color: #c7d2dc;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.divider {
+    width: 100px;
+    height: 4px;
+    background: var(--green);
+    margin: 2rem auto;
+}
+
+.footer {
+    margin-top: 3rem;
+    color: rgba(255,255,255,0.65);
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    .tagline {
+        font-size: 1rem;
+    }
+
+    .description {
+        font-size: 0.95rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <div class="logo-icon"></div>
+    </div>
+
+    <h1><span class="brand">Open Road Intel</span></h1>
+
+    <p class="tagline">
+        Travel Smarter. Explore Deeper.
+    </p>
+
+    <div class="divider"></div>
+
+    <h2 class="coming-soon">
+        Great Things Coming Soon!
+    </h2>
+
+    <p class="description">
+        Open Road Intel is building a smarter way to discover road trips,
+        hidden attractions, scenic drives, historic landmarks, national parks,
+        and unforgettable journeys. We're working hard behind the scenes and
+        can't wait to share what we've been creating.
+    </p>
+
+    <div class="footer">
+        © 2026 Open Road Intel
+    </div>
+
+</div>
+
+</body>
+</html>
