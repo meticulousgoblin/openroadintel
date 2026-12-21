@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "name": "Grand Canyon Visitor Center",
+    "state": "Arizona",
+    "lat": 36.0587,
+    "lng": -112.1088,
+    "interests": [
+      "Parks & Outdoors",
+      "Scenic Views"
+    ],
+    "description": "South Rim jumping-off point for canyon exploration. Check current NPS updates.",
+    "url": "https://www.nps.gov/grca/index.htm"
+  },
+  {
+    "id": 2,
+    "name": "White Sands Visitor Center",
+    "state": "New Mexico",
+    "lat": 32.779659,
+    "lng": -106.172391,
+    "interests": [
+      "Parks & Outdoors",
+      "Scenic Views",
+      "Science & Tech"
+    ],
+    "description": "A starting point for exploring the gypsum dunes of White Sands.",
+    "url": "https://www.nps.gov/whsa/index.htm"
+  },
+  {
+    "id": 3,
+    "name": "Fordyce Bathhouse Visitor Center",
+    "state": "Arkansas",
+    "lat": 34.513763,
+    "lng": -93.053406,
+    "interests": [
+      "History",
+      "Parks & Outdoors",
+      "Oddities"
+    ],
+    "description": "Historic bathhouse and visitor center in Hot Springs National Park.",
+    "url": "https://www.nps.gov/hosp/index.htm"
+  },
+  {
+    "id": 4,
+    "name": "Grand Canyon Mather Point area",
+    "state": "Arizona",
+    "lat": 36.0602,
+    "lng": -112.1068,
+    "interests": [
+      "Scenic Views",
+      "Parks & Outdoors"
+    ],
+    "description": "Canyon-rim area; point is an NPS-published amphitheater coordinate.",
+    "url": "https://www.nps.gov/grca/index.htm"
+  },
+  {
+    "id": 5,
+    "name": "White Sands Dune Life Nature Trail",
+    "state": "New Mexico",
+    "lat": 32.793557,
+    "lng": -106.212602,
+    "interests": [
+      "Parks & Outdoors",
+      "Science & Tech",
+      "Scenic Views"
+    ],
+    "description": "An interpretive trail to discover dune ecology.",
+    "url": "https://www.nps.gov/whsa/index.htm"
+  }
+]
